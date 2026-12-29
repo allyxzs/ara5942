@@ -1,0 +1,33 @@
+{
+ "n": 5942,
+ "name": "Water on the Property Chronicler",
+ "function": "Diary of rains and drought on the farm",
+ "palette": "#118ab2",
+ "layout": "barn",
+ "port": 59420,
+ "defaults": [
+  40.0,
+  10.0,
+  3.0,
+  9.0
+ ],
+ "result": [
+  30.0,
+  3.33,
+  37.0,
+  25.0
+ ],
+ "inputs": [
+  "Field events to record (property water tasks)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 46 q12-12 24 0 q12 12 24 0 q12-12 24 0 q10 10 20 2 M14 74 q12-12 24 0 q12 12 24 0 q12-12 24 0 q10 10 20 2\" fill=\"none\" stroke=\"#118ab2\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M60 30 V14 M48 22 l12-10 12 10\" fill=\"none\" stroke=\"#118ab2\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
