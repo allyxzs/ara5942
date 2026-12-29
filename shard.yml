@@ -1,0 +1,10 @@
+name: ara5942
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Water on the Property Chronicler — Diary of rains and drought on the farm (ARA 5942, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5942:
+    main: src/main.cr
